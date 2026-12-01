@@ -29,10 +29,13 @@
   &nbsp;&nbsp;&nbsp;&nbsp;[![Chrome Web Store](https://img.shields.io/badge/Try_it_free-Chrome_Web_Store-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/webgist/dnbidheddllimfeblnkaeoolmcmmdeee)
 - 🎯 **[JobMatchAI](https://github.com/wadekarg/JobMatchAI)** - Chrome extension — score your resume against job postings. AI gap analysis + auto-fill.<br>
   &nbsp;&nbsp;&nbsp;&nbsp;[![Chrome Web Store](https://img.shields.io/badge/Try_it_free-Chrome_Web_Store-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/jobmatch-ai-%E2%80%93-smart-resum/pfdlaofmcbmjnljfiembdcadcjjnlcia?hl=en-US)
-- 🧩 **[DS-Algo Playground](https://wadekarg.github.io/DS-Algo-Playground)** - Interactive visualizer for 19 DS&A topics with step-by-step canvas animations and quizzes.
+- 🧩 **[DS-Algo Playground](https://github.com/wadekarg/DS-Algo-Playground)** - Interactive DS&A visualizer + 150 NeetCode problems you can solve and run in-browser in Python or C.<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;[![Try it](https://img.shields.io/badge/Try_it-DS--Algo_Playground-8E44AD?style=flat-square&logo=githubpages&logoColor=white)](https://wadekarg.github.io/DS-Algo-Playground/)
 - 🧠 **[POMDP Navigation](https://github.com/wadekarg/POMDP)** - RL agent navigating a grid with zero location info. Q-Learning + Bayesian belief states.
-- 🎮 **[RL Interactive Lab](https://github.com/wadekarg/RL-interactive-lab)** - Browser-based RL learning platform. 13 algorithms, 4 environments, 10-chapter course.
-- 🔬 **[Decision Boundary](https://github.com/wadekarg/Decision-Boundry-using-Neural-Network)** - Perceptron learning with live decision boundary visualization.
+- 🎮 **[RL Interactive Lab](https://github.com/wadekarg/RL-interactive-lab)** - Browser-based RL learning platform. 13 algorithms, 4 environments, 10-chapter course.<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;[![Try it](https://img.shields.io/badge/Try_it-RL_Interactive_Lab-E67E22?style=flat-square&logo=githubpages&logoColor=white)](https://wadekarg.github.io/RL-interactive-lab/)
+- 🔬 **[Decision Boundary](https://github.com/wadekarg/Decision-Boundry-using-Neural-Network)** - Perceptron learning with live decision boundary visualization.<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;[![Try it](https://img.shields.io/badge/Try_it-Decision_Boundary-16A085?style=flat-square&logo=githubpages&logoColor=white)](https://wadekarg.github.io/Decision-Boundry-using-Neural-Network/)
 
 ---
 
